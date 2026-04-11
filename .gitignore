@@ -1,3 +1,6 @@
+// Copyright © 2026 [Jason Lee Harvey]. All rights reserved.
+
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]

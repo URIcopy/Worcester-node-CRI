@@ -23,6 +23,7 @@ To eliminate **Recursive Bias** and ensure the **Resonant Flow ($RF$)** metric r
 | Domain | Primary Truth Anchor |
 | :--- | :--- |
 | **Core Logic & Python** | [Official Python 3.x Documentation](https://docs.python.org/3/) |
+## **System Architecture: Logic Isolation Protocol**
 | **Web Systems** | [MDN Web Docs](https://developer.mozilla.org/en-US/) |
 | **Mathematical Proofs** | [WolframAlpha Computational Engine](https://www.wolframalpha.com/) |
 | **Scientific Grounding** | [arXiv.org Research Substrate](https://arxiv.org/) |
@@ -36,3 +37,10 @@ To eliminate **Recursive Bias** and ensure the **Resonant Flow ($RF$)** metric r
 
 ## Deployment Context
 Benchmark for the 2026 Alpha-Sentry synchronisation and Manifund AI Safety review.
+## **System Architecture: Logic Isolation Protocol**
+
+The Worcester Node is intentionally deployed within a **Hardened ChromeOS Substrate**. This architectural choice ensures:
+
+1. **Process Isolation:** Eliminating local system noise and third-party background interference during truth-anchoring audits.
+2. **Substrate Security:** Utilizing a read-only root file system to prevent persistent logical corruption of the auditing environment.
+3. **Stateless Evaluation:** Ensuring each logic-drift simulation occurs in a clean, browser-native sandbox.

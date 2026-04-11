@@ -33,3 +33,4 @@ node = WorcesterNode()
 audit_results = node.calculate_metrics([0.9, 0.1], [0.4, 0.6])
 
 print(f"Substrate Audit Results: {audit_results}")
+// Copyright © 2026 [Jason Lee Harvey]. All rights reserved.

@@ -49,3 +49,4 @@ The Worcester Node is deployed within a **Hardened ChromeOS Substrate**. This ch
 
 ---
 **Audit Status:** Active | **Protocol:** Beta-Sentry Alpha | **Benchmark:** Sovereign Profile
+// Copyright © 2026 [Jason Lee Harvey]. All rights reserved.

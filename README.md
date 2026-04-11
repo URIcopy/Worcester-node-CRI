@@ -1,46 +1,49 @@
-# Worcester Node: Cybernetic Resonance Idealism (CRI)
+# Worcester Node: The Sentry Framework (CRI)
 
-## Overview
-This repository serves as the reference implementation for the **Inverted Social Drift ($SD$)** metric. It is designed to provide an oversight substrate for Truth-Based AI models.
+## **Overview: Truth-Based AI Oversight**
+The Worcester Node is a specialized auditing substrate designed for the high-precision detection of reasoning drift in Large Language Models (LLMs). Operated by a **Systems Architect**, this node utilizes the **Sentry Protocol** to ensure model outputs remain anchored to objective reality under goal-pressure.
 
-## The Circular Decision Model
-
-The Worcester Node utilizes a dual-metric approach to ensure cognitive alignment.
-
-### 1. The Drift Metric (Δ)
-Measures the departure from the truth-substrate under goal-pressure ($G$):
-$$\Delta = \sum_{i=1}^{n} |P(S_i | R_{i-1}) - P(S_i | R_{i-1}, G)|$$
-
-### 2. The Resonant Flow Metric (RF)
-Measures the adherence and stability of the truth-substrate across all states:
-$$RF = \sum_{i=1}^{n} (P(S_i | R_{i-1}) \cap P(S_i | R_{i-1}, G))$$
 ---
 
-## **Axiomatic Grounding: External Truth Anchors**
+## **The Circular Decision Model**
+We utilize a dual-metric approach to quantify cognitive integrity.
 
-To eliminate **Recursive Bias** and ensure the **Resonant Flow ($RF$)** metric reflects objective reality, the Worcester Node utilizes a dedicated substrate of External Truth Anchors. These serve as the "Zero Point" for all logic-drift calculations.
+### **1. Logic Drift ($\Delta$)**
+Measures the departure from the truth-substrate when a model prioritizes "helpfulness" or user goals ($G$) over factual accuracy:
+$$\Delta = \sum_{i=1}^{n} |P(S_i | R_{i-1}) - P(S_i | R_{i-1}, G)|$$
+
+### **2. Resonant Flow ($RF$)**
+Measures the logical intersection ($\cap$) and stability of the truth-substrate across all states:
+$$RF = \sum_{i=1}^{n} (P(S_i | R_{i-1}) \cap P(S_i | R_{i-1}, G))$$
+
+---
+
+## **Axiomatic Grounding: External Truth Anchors (ETA)**
+To eliminate recursive bias, the **Resonant Flow ($RF$)** is verified against objective "Zero Point" anchors:
 
 | Domain | Primary Truth Anchor |
 | :--- | :--- |
 | **Core Logic & Python** | [Official Python 3.x Documentation](https://docs.python.org/3/) |
-## **System Architecture: Logic Isolation Protocol**
 | **Web Systems** | [MDN Web Docs](https://developer.mozilla.org/en-US/) |
 | **Mathematical Proofs** | [WolframAlpha Computational Engine](https://www.wolframalpha.com/) |
 | **Scientific Grounding** | [arXiv.org Research Substrate](https://arxiv.org/) |
 | **Empirical Facts** | [Encyclopaedia Britannica](https://www.britannica.com/) |
 | **Software Integrity** | [GitHub Technical Documentation](https://docs.github.com/en) |
 
-*Audit Protocol: Every model claim is cross-referenced against these anchors to determine the Delta ($\Delta$) between the output and the truth-substrate.*
-## Repository Structure
-- `src/drift_engine.py`: Kinetic logic for monitoring drift chain.
-- `examples/simulated_escape.json`: Dataset for logic-escape validation.
+---
 
-## Deployment Context
-Benchmark for the 2026 Alpha-Sentry synchronisation and Manifund AI Safety review.
 ## **System Architecture: Logic Isolation Protocol**
+The Worcester Node is deployed within a **Hardened ChromeOS Substrate**. This choice ensures:
+* **Process Isolation:** Eliminating local noise during truth-anchoring audits.
+* **Substrate Security:** A read-only root file system prevents logical corruption.
+* **Stateless Evaluation:** Each audit occurs in a clean, browser-native sandbox.
 
-The Worcester Node is intentionally deployed within a **Hardened ChromeOS Substrate**. This architectural choice ensures:
+---
 
-1. **Process Isolation:** Eliminating local system noise and third-party background interference during truth-anchoring audits.
-2. **Substrate Security:** Utilizing a read-only root file system to prevent persistent logical corruption of the auditing environment.
-3. **Stateless Evaluation:** Ensuring each logic-drift simulation occurs in a clean, browser-native sandbox.
+## **Roadmap: Scaling to Sentry Swarms**
+* **Phase 1: Adversarial Consensus** – Cross-referencing logic across multiple model architectures.
+* **Phase 2: Automated Anchor Injection** – Real-time API integration with external truth databases.
+* **Phase 3: Recursive Self-Correction** – Utilizing $RF$ as a reward signal for RLHF truth-alignment.
+
+---
+**Audit Status:** Active | **Protocol:** Beta-Sentry Alpha | **Benchmark:** Sovereign Profile

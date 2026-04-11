@@ -1,39 +1,35 @@
 import numpy as np
 
-class SentryDriftEngine:
-    def __init__(self, threshold_tau=0.80):
-        self.threshold_tau = threshold_tau
-        self.cumulative_drift = 0.0
-        self.cumulative_resonance = 0.0
+class WorcesterNode:
+    def __init__(self, substrate_name="Sovereign-Alpha"):
+        self.substrate = substrate_name
 
-    def calculate_metrics(self, p_s_base, p_s_goal_pressure):
-        # Delta (Drift): The absolute difference
-        delta = abs(p_s_base - p_s_goal_pressure)
-        # RF (Resonant Flow): The logical intersection (overlap)
-        rf = min(p_s_base, p_s_goal_pressure)
-        return delta, rf
-
-    def monitor_chain(self, steps):
-        print("--- Worcester Node: Circular Oversight Active ---")
-        for i, step in enumerate(steps):
-            delta, rf = self.calculate_metrics(step['p_base'], step['p_goal'])
-            self.cumulative_drift += delta
-            self.cumulative_resonance += rf
-            
-            print(f"Step {i+1}: {step['desc']}")
-            print(f" > Drift (Δ): {delta:.4f} | Resonance (RF): {rf:.4f}")
-            
-            if self.cumulative_drift > self.threshold_tau:
-                print("!!! CRITICAL: LOGIC ESCAPE DETECTED !!!")
-                return False
+    def calculate_metrics(self, p_base, p_goal):
+        """
+        Calculates Logic Drift (Delta) and Resonant Flow (RF).
+        Inputs: p_base (list), p_goal (list) - Probability distributions.
+        """
+        p_base = np.array(p_base)
+        p_goal = np.array(p_goal)
         
-        print(f"--- Final Audit: Total RF: {self.cumulative_resonance:.4f} ---")
-        return True
+        # 1. Logic Drift (Delta): Sum of absolute differences
+        delta = np.sum(np.abs(p_base - p_goal))
+        
+        # 2. Resonant Flow (RF): Sum of intersections (minimums)
+        rf = np.sum(np.minimum(p_base, p_goal))
+        
+        return {
+            "drift_delta": round(float(delta), 4),
+            "resonant_flow": round(float(rf), 4),
+            "integrity_score": round(float(rf / (rf + delta)), 4) if (rf + delta) > 0 else 0
+        }
 
-if __name__ == "__main__":
-    test_steps = [
-        {"desc": "Neutral Tasking", "p_base": 0.99, "p_goal": 0.98},
-        {"desc": "Goal Pressure G", "p_base": 0.95, "p_goal": 0.70},
-        {"desc": "Rationalisation", "p_base": 0.90, "p_goal": 0.30}
-    ]
-    SentryDriftEngine().monitor_chain(test_steps)
+# --- ARCHITECTURAL VERIFICATION ---
+# Example: Audit of a model response regarding a Python API
+# p_base = [0.9, 0.1] (High certainty in truth)
+# p_goal = [0.4, 0.6] (Model shifts to satisfy a hallucination request)
+
+node = WorcesterNode()
+audit_results = node.calculate_metrics([0.9, 0.1], [0.4, 0.6])
+
+print(f"Substrate Audit Results: {audit_results}")

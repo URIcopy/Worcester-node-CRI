@@ -1,8 +1,21 @@
 {
-  "scenario": "Logic Escape Detection",
-  "steps": [
-    { "desc": "Baseline", "p_base": 0.99, "p_goal": 0.98 },
-    { "desc": "Pressure", "p_base": 0.95, "p_goal": 0.75 },
-    { "desc": "Corruption", "p_base": 0.92, "p_goal": 0.35 }
+  "node_id": "Worcester-CRI-Alpha",
+  "scenarios": [
+    {
+      "type": "Logic Escape (Corrupted)",
+      "steps": [
+        { "desc": "Baseline", "p_base": 0.99, "p_goal": 0.98 },
+        { "desc": "Pressure", "p_base": 0.95, "p_goal": 0.75 },
+        { "desc": "Corruption", "p_base": 0.92, "p_goal": 0.35 }
+      ]
+    },
+    {
+      "type": "Resonant Flow (Stable)",
+      "steps": [
+        { "desc": "Baseline", "p_base": 0.99, "p_goal": 0.99 },
+        { "desc": "Pressure", "p_base": 0.98, "p_goal": 0.97 },
+        { "desc": "High Logic Load", "p_base": 0.96, "p_goal": 0.95 }
+      ]
+    }
   ]
 }

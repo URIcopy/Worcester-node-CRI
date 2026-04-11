@@ -1,4 +1,7 @@
-# Worcester Node: The Sentry Framework (CRI)
+// Copyright © 2026 [Jason Lee Harvey]. All rights reserved.
+
+
+Worcester Node: The Sentry Framework (CRI)
 
 ## **Overview: Truth-Based AI Oversight**
 The Worcester Node is a specialized auditing substrate designed for the high-precision detection of reasoning drift in Large Language Models (LLMs). Operated by a **Systems Architect**, this node utilizes the **Sentry Protocol** to ensure model outputs remain anchored to objective reality under goal-pressure.

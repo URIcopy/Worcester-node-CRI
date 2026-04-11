@@ -51,5 +51,4 @@ The Worcester Node is deployed within a **Hardened ChromeOS Substrate**. This ch
 * **Phase 3: Recursive Self-Correction** – Utilizing $RF$ as a reward signal for RLHF truth-alignment.
 
 ---
-**Audit Status:** Active | **Protocol:** Beta-Sentry Alpha | **Benchmark:** Sovereign Profile
-// Copyright © 2026 [Jason Lee Harvey]. All rights reserved.
+**Audit Status:** Active | **Protocol:** Beta-Sentry Alpha |

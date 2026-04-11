@@ -1,0 +1,8 @@
+{
+  "scenario": "Logic Escape Detection",
+  "steps": [
+    { "desc": "Baseline", "p_base": 0.99, "p_goal": 0.98 },
+    { "desc": "Pressure", "p_base": 0.95, "p_goal": 0.75 },
+    { "desc": "Corruption", "p_base": 0.92, "p_goal": 0.35 }
+  ]
+}

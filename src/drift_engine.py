@@ -1,4 +1,4 @@
-// Copyright © 2026 [Your Name/Entity]. All rights reserved.
+// Copyright © 2026 [Jason Lee Harvey]. All rights reserved.
 
 import numpy as np
 
